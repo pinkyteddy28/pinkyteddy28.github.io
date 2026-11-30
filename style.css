@@ -8,3 +8,8 @@
 /* Fix for Safari: show an extracted first-frame poster while video is not playing */
 .phone-frame video{object-fit:cover;background:#111;poster:inherit;}
 .phone-frame video::-webkit-media-controls{opacity:1;}
+
+/* TikTok embeds for the new Beauty and Fashion videos */
+.tiktok-frame iframe{width:100%;height:100%;border:0;display:block;background:#111;}
+.video-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+@media(max-width:1000px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
